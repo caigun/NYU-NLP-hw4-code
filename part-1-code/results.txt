@@ -1,0 +1,14 @@
+python3 main.py --train --eval --debug_train
+{'accuracy': 0.901}
+
+python3 main.py --train --eval
+{'accuracy': 0.93476}
+
+python main.py --eval_transformed
+{'accuracy': 0.8902}
+
+python main.py --eval --model_dir out_augmented
+{'accuracy': 0.910}
+
+python main.py --eval_transformed --model_dir out_augmented
+{'accuracy': 0.9048}

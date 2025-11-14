@@ -1,0 +1,12 @@
+Before adding new tokens:
+{'num_examples': 4225, 'mean_nl_len': 18.097278106508877, 'mean_sql_len': 217.37254437869822, 'vocab_nl': 792, 'vocab_sql': 556}
+After adding new tokens:
+{'num_examples': 4225, 'mean_nl_len': 19.51526627218935, 'mean_sql_len': 118.68615384615384, 'vocab_nl': 782, 'vocab_sql': 515}
+Before adding new tokens:
+{'num_examples': 466, 'mean_nl_len': 18.070815450643778, 'mean_sql_len': 211.05364806866953, 'vocab_nl': 466, 'vocab_sql': 396}
+After adding new tokens:
+{'num_examples': 466, 'mean_nl_len': 19.487124463519315, 'mean_sql_len': 114.83476394849785, 'vocab_nl': 457, 'vocab_sql': 336}
+Before adding new tokens:
+{'num_examples': 432, 'mean_nl_len': 15.768518518518519, 'mean_sql_len': 0.0, 'vocab_nl': 356, 'vocab_sql': 0}
+After adding new tokens:
+{'num_examples': 432, 'mean_nl_len': 16.944444444444443, 'mean_sql_len': 0.0, 'vocab_nl': 348, 'vocab_sql': 0}
